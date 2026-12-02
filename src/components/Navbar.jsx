@@ -1,15 +1,21 @@
-import { Link } from 'react-router-dom'
+import { NavLink } from 'react-router-dom'
 
 function Navbar() {
   return (
-    <nav className="navbar navbar-dark bg-dark px-4 py-3">
-      <h2 className="navbar-brand">Kape Mundo</h2>
+    <nav className="navbar navbar-dark bg-dark custom-navbar">
+      <div className="container d-flex flex-wrap justify-content-between align-items-center">
 
-      <div className="d-flex flex-wrap gap-4">
-        <Link to="/" className="text-white">Home</Link>
-        <Link to="/about" className="text-white">About</Link>
-        <Link to="/products" className="text-white">Products</Link>
-        <Link to="/contact" className="text-white">Contact</Link>
+        <NavLink to="/" className="navbar-brand">
+          KAPE MUNDO
+        </NavLink>
+
+        <div className="navigation-links">
+          <NavLink to="/" end>Home</NavLink>
+          <NavLink to="/about">About</NavLink>
+          <NavLink to="/products">Products</NavLink>
+          <NavLink to="/contact">Contact</NavLink>
+        </div>
+
       </div>
     </nav>
   )

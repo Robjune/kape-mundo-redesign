@@ -1,0 +1,395 @@
+body {
+  background-color: #f2e5d5;
+  color: #3b2416;
+}
+
+h1, h2, h3, h4, h5 {
+  color: #3b2416;
+}
+
+.bg-dark {
+  background-color: #3b2416 !important;
+}
+
+.btn-dark {
+  background-color: #795548;
+  border-color: #795548;
+  color: #ffffff;
+}
+
+.btn-dark:hover {
+  background-color: #3b2416;
+  border-color: #3b2416;
+}
+
+.card {
+  background-color: #fff8ef;
+  border: 1px solid #d4b996;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.form-control {
+  background-color: #fff8ef;
+  border-color: #d4b996;
+}
+
+footer {
+  background-color: #3b2416;
+}
+
+::selection {
+  background-color: #795548;
+  color: white;
+}
+/* Homepage Hero Section */
+
+.hero-section {
+  min-height: 550px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #ffffff;
+}
+
+.hero-section h1 {
+  color: #ffffff;
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  color: #d4b996;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 4px;
+}
+
+.hero-description {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.hero-section .btn {
+  padding: 14px 28px;
+}
+
+/* Section Divider */
+
+.section-divider {
+  width: 70px;
+  height: 3px;
+  background-color: #795548;
+  margin: 20px auto;
+}
+
+/* Featured Products */
+
+.featured-section {
+  background-color: #e5d2bc;
+}
+
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 450px;
+    padding: 40px 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+}
+/* Navigation Bar */
+
+.custom-navbar {
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.custom-navbar .navbar-brand {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-decoration: none;
+  color: #fff8ef;
+}
+
+.navigation-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navigation-links a {
+  color: #fff8ef;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.navigation-links a:hover {
+  color: #d4b996;
+}
+
+.navigation-links a.active {
+  color: #d4b996;
+  border-bottom: 2px solid #d4b996;
+}
+
+/* Mobile Navigation */
+
+@media (max-width: 768px) {
+  .custom-navbar .container {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .custom-navbar .navbar-brand {
+    font-size: 22px;
+    margin-right: 0;
+  }
+
+  .navigation-links {
+    gap: 18px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navigation-links a {
+    font-size: 12px;
+  }
+}
+/* About Page */
+
+.about-header {
+  background-color: #795548;
+  padding: 70px 20px;
+  color: #fff8ef;
+}
+
+.about-header h1 {
+  color: #fff8ef;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.about-header p {
+  color: #fff8ef;
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+.about-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Team Section */
+
+.team-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #795548;
+  color: #fff8ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 auto 25px;
+}
+
+/* About Page Mobile Layout */
+
+@media (max-width: 768px) {
+  .about-header {
+    padding: 45px 15px;
+  }
+
+  .about-header h1 {
+    font-size: 2rem;
+  }
+
+  .about-image {
+    height: 250px;
+  }
+}
+/* Team Photos */
+
+.team-photo {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #d4b996;
+  margin: 0 auto 20px;
+  transition: transform 0.3s ease;
+}
+
+.team-photo:hover {
+  transform: scale(1.08);
+}
+
+/* Updated Team Photo Design */
+
+.team-photo {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  border: none;
+  margin: 0 auto 25px;
+  transition: transform 0.3s ease;
+}
+
+.team-photo:hover {
+  transform: scale(1.04);
+}
+
+.team-photo + h4 {
+  color: #3b2416;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.card h6 {
+  color: #795548;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+.james-photo {
+  object-position: center top;
+}
+.manager-photo {
+  object-position: center top;
+}
+/* Footer Design */
+
+.custom-footer {
+  background-color: #3b2416;
+  color: #f2e5d5;
+  padding: 60px 0 25px;
+}
+
+.custom-footer h4,
+.custom-footer h5 {
+  color: #fff8ef;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.custom-footer p {
+  color: #d4b996;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links a,
+.footer-contact {
+  color: #d4b996;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact:hover {
+  color: #ffffff;
+}
+
+.custom-footer hr {
+  border-color: #d4b996;
+  margin: 35px 0 25px;
+}
+
+@media (max-width: 768px) {
+  .custom-footer {
+    text-align: center;
+    padding: 40px 20px 25px;
+  }
+}
+/* Contact Page Design */
+
+.contact-info {
+  border-left: 5px solid #795548;
+}
+
+.contact-info h5 {
+  color: #3b2416;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.contact-info p {
+  color: #6b5142;
+}
+
+.contact-form {
+  box-shadow: 0 5px 20px rgba(59, 36, 22, 0.1);
+}
+
+.contact-form:hover,
+.contact-info:hover {
+  transform: none;
+}
+
+.contact-form .form-label {
+  color: #3b2416;
+  font-weight: 600;
+}
+
+.contact-form .form-control {
+  padding: 14px;
+  border-radius: 6px;
+  background-color: #ffffff;
+}
+
+.contact-form .form-control:focus {
+  border-color: #795548;
+  box-shadow: 0 0 0 3px rgba(121, 85, 72, 0.15);
+}
+
+.contact-form .btn {
+  padding: 15px;
+  border-radius: 6px;
+}
